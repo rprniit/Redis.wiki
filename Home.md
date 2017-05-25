@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/23252166/cant-run-jedis-example-jedisconnectionexception-could-not-get-a-resource-from
